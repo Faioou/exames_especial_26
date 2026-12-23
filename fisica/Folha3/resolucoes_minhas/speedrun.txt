@@ -1,0 +1,37 @@
+1ª ronda: 12/10
+exercicio 16. 7 horas 4 min 58 segundos
+exercicio 15. 8 horas 59 min 52 segundos
+exercicio 14. 7 horas 15 min
+exercicio 10. 2 horas 39 min 36 segundos
+exercicio 9.  2 horas 38 min 51 segundos
+exercicio 5. 26 minutos e 11 segundos
+exercicio 2. 1 hora 4 min 19 segundos
+epoca_especial_2024:
+epoca_especial_2025:
+epoca_especial_2026:
+epoca_normal_2024:
+epoca_normal_2025:
+epoca_normal_2026:
+epoca_recurso_2024:
+epoca_recurso_2025:
+epoca_recurso_2026:
+
+
+
+2ª ronda:
+exercicio 16. 
+exercicio 15. 
+exercicio 14. 
+exercicio 10. 
+exercicio 9. 
+exercicio 5. 
+exercicio 2. 
+epoca_especial_2024:
+epoca_especial_2025:
+epoca_especial_2026:
+epoca_normal_2024:
+epoca_normal_2025:
+epoca_normal_2026:
+epoca_recurso_2024:
+epoca_recurso_2025:
+epoca_recurso_2026:
